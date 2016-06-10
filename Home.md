@@ -1,3 +1,4 @@
 # Home
 
-* [[AWS]]
+* [[AWS]] - Amazon Web Services
+* [[GAE]] - Google App Engine
