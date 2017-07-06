@@ -46,7 +46,7 @@
 
 ## programming
 * [Computer Scientist's Trivia](https://keon.io/computer-scientists-trivia/)
-* [List Out of Lambda] (http://stevelosh.com/blog/2013/03/list-out-of-lambda/)
+* [List Out of Lambda](http://stevelosh.com/blog/2013/03/list-out-of-lambda/)
 * [The LMAX Architecture](https://martinfowler.com/articles/lmax.html)
 
 ### Erlang
