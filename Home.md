@@ -16,7 +16,7 @@
 
 ### networking
 * [Bypassing the Linux kernel for high-performance packet filtering](https://blog.cloudflare.com/kernel-bypass/)
- * [Related HN discussion](https://news.ycombinator.com/item?id=10181042)
+  * [Related HN discussion](https://news.ycombinator.com/item?id=10181042)
 * [Data Plane Development Kit Kernel NIC Interface](http://dpdk.org/doc/guides/prog_guide/kernel_nic_interface.html)
 * [netem - emulate variable delay, loss, duplication and re-ordering on network interfaces](https://wiki.linuxfoundation.org/networking/netem)
 * [Network Protocols For Anyone Who Knows A Programming Language](https://www.destroyallsoftware.com/compendium/network-protocols?share_key=97d3ba4c24d21147)
@@ -36,7 +36,7 @@
 * [Pushing the Limits of Kernel Networking](https://linuxplumbersconf.org/2015/ocw/system/presentations/2799/original/pushing-kernel-networking.pdf)
 * [RHEL Performance Tuning Guide](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Performance_Tuning_Guide/chap-Red_Hat_Enterprise_Linux-Performance_Tuning_Guide-Overview.html)
 * [Two frequently used system calls are ~77% slower on AWS EC2](https://blog.packagecloud.io/eng/2017/03/08/system-calls-are-much-slower-on-ec2/)
- * [Related HN discussion](https://news.ycombinator.com/item?id=13813079)
+  * [Related HN discussion](https://news.ycombinator.com/item?id=13813079)
 
 ### web servers
 * [How to setup SSL on Amazon Web Services with Nginx](https://blog.nikitaog.me/2016/02/12/how-to-setup-ssl-on-amazon-web-services-with-nginx/)
