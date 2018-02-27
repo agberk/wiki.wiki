@@ -69,3 +69,4 @@
 
 ### git
 * [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+* [Keep A Change Log](http://keepachangelog.com/en/1.0.0/)
